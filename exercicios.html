@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercícios e Simulados - Cursinho PRF</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <h1>🚔 Cursinho PRF</h1>
+            <p>Seu caminho para a aprovação na Polícia Rodoviária Federal</p>
+        </div>
+    </header>
+
+    <nav>
+        <div class="container">
+            <ul>
+                <li><a href="index.html">📚 Conteúdos</a></li>
+                <li><a href="exercicios.html" class="active">📝 Exercícios e Simulados</a></li>
+                <li><a href="video.html">🎥 Vídeo Aulas</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main>
+        <div class="container">
+            
+            <section class="intro-exercicios">
+                <h2>📝 Exercícios e Simulados</h2>
+                <p>Pratique com questões comentadas e simulados no estilo da banca CESPE/CEBRASPE. <strong>Responda e veja o gabarito instantaneamente!</strong></p>
+            </section>
+
+            <section class="simulado-online">
+                <h2>🎯 Simulado Rápido (10 Questões)</h2>
+                <p class="simulado-info">Tempo sugerido: 15 minutos | Banca: CESPE/CEBRASPE</p>
+                
+                <form id="simulado-form">
+                    
+                    <!-- Questão 1 -->
+                    <div class="questao" id="q1">
+                        <p class="numero-questao">Questão 1</p>
+                        <p class="enunciado">De acordo com o CTB (Lei 9.503/97), a velocidade máxima em vias urbanas de trânsito rápido é de:</p>
+                        <label><input type="radio" name="q1" value="A"> A) 60 km/h</label>
+                        <label><input type="radio" name="q1" value="B"> B) 80 km/h</label>
+                        <label><input type="radio" name="q1" value="C"> C) 100 km/h</label>
+                        <label><input type="radio" name="q1" value="D"> D) 120 km/h</label>
+                        <div class="gabarito" id="gab-q1">
+                            <p><strong>Gabarito: B</strong> - Art. 61 do CTB: 80 km/h em vias de trânsito rápido (artérias).</p>
+                        </div>
+                    </div>
+
+                    <!-- Questão 2 -->
+                    <div class="questao" id="q2">
+                        <p class="numero-questao">Questão 2</p>
+                        <p class="enunciado">A suspensão do direito de dirigir, como penalidade administrativa, pode variar de:</p>
+                        <label><input type="radio" name="q2" value="A"> A) 1 mês a 6 meses</label>
+                        <label><input type="radio" name="q2" value="B"> B) 2 meses a 5 anos</label>
+                        <label><input type="radio" name="q2" value="C"> C) 6 meses a 10 anos</label>
+                        <label><input type="radio" name="q2" value="D"> D) 1 ano a 20 anos</label>
+                        <div class="gabarito" id="gab-q2">
+                            <p><strong>Gabarito: B</strong> - Art. 256 do CTB: a suspensão varia de 2 meses a 5 anos, podendo chegar a 10 anos em casos graves.</p>
+                        </div>
+                    </div>
+
+                    <!-- Questão 3 -->
+                    <div class="questao" id="q3">
+                        <p class="numero-questao">Questão 3</p>
+                        <p class="enunciado">Conforme a Constituição Federal, o direito de propriedade:</p>
+                        <label><input type="radio" name="q3" value="A"> A) É absoluto e incondicional</label>
+                        <label><input type="radio" name="q3" value="B"> B) Atende à sua função social</label>
+                        <label><input type="radio" name="q3" value="C"> C) Não pode ser desapropriado por utilidade pública</label>
+                        <label><input type="radio" name="q3" value="D"> D) É garantido apenas a pessoas naturais</label>
+                        <div class="gabarito" id="gab-q3">
+                            <p><strong>Gabarito: B</strong> - Art. 5º, XXIII da CF: a propriedade atende a sua função social.</p>
+                        </div>
+                    </div>
+
+                    <!-- Questão 4 -->
+                    <div class="questao" id="q4">
+                        <p class="numero-questao">Questão 4</p>
+                        <p class="enunciado">A Lei 14.133/2021 (Nova Lei de Licitações) estabelece que o valor estimado do contrato deve ser:</p>
+                        <label><input type="radio" name="q4" value="A"> A) Secreto até o julgamento</label>
+                        <label><input type="radio" name="q4" value="B"> B) Divulgado no edital de licitação</label>
+                        <label><input type="radio" name="q4" value="C"> C) Informado apenas aos licitantes habilitados</label>
+                        <label><input type="radio" name="q4" value="D"> D) Fixado após a abertura das propostas</label>
+                        <div class="gabarito" id="gab-q4">
+                            <p><strong>Gabarito: B</strong> - Art. 21, §1º da Lei 14.133/21: o valor estimado deve constar do edital.</p>
+                        </div>
+                    </div>
+
+                    <!-- Questão 5 -->
+                    <div class="questao" id="q5">
+                        <p class="numero-questao">Questão 5</p>
+                        <p class="enunciado">No Código Penal, o crime de homicídio simples (art. 121) possui pena de:</p>
+                        <label><input type="radio" name="q5" value="A"> A) 2 a 6 anos de reclusão</label>
+                        <label><input type="radio" name="q5" value="B"> B) 4 a 8 anos de reclusão</label>
+                        <label><input type="radio" name="q5" value="C"> C) 6 a 20 anos de reclusão</label>
+                        <label><input type="radio" name="q5" value="D"> D) 8 a 12 anos de reclusão</label>
+                        <div class="gabarito" id="gab-q5">
+                            <p><strong>Gabarito: C</strong> - Art. 121, §1º do CP: pena de 6 a 20 anos de reclusão.</p>
+                        </div>
+                    </div>
+
+                    <!-- Questão 6 -->
+                    <div class="questao" id="q6">
+                        <p class="numero-questao">Questão 6</p>
+                        <p class="enunciado">A embriaguez ao volante, segundo o CTB, configura infração:</p>
+                        <label><input type="radio" name="q6" value="A"> A) Leve</label>
+                        <label><input type="radio" name="q6" value="B"> B - Média</label>
+                        <label><input type="radio" name="q6" value="C"> C) Grave</label>
+                        <label><input type="radio" name="q6" value="D"> D) Gravíssima</label>
+                        <div class="gabarito" id="gab-q6">
+                            <p><strong>Gabarito: D</strong> - Art. 165-A do CTB: embriaguez é infração gravíssima, com penalidade de multa e suspensão.</p>
+                        </div>
+                    </div>
+
+                    <!-- Questão 7 -->
+                    <div class="questao" id="q7">
+                        <p class="numero-questao">Questão 7</p>
+                        <p class="enunciado">A garantia do <em>habeas corpus</em> está prevista no artigo:</p>
+                        <label><input type="radio" name="q7" value="A"> A) Art. 5º, LXVIII da CF</label>
+                        <label><input type="radio" name="q7" value="B"> B) Art. 5º, LXIX da CF</label>
+                        <label><input type="radio" name="q7" value="C"> C) Art. 5º, LXX da CF</label>
+                        <label><input type="radio" name="q7" value="D"> D) Art. 5º, LXXI da CF</label>
+                        <div class="gabarito" id="gab-q7">
+                            <p><strong>Gabarito: A</strong> - Art. 5º, LXVIII: "conceder-se-á <em>habeas corpus</em> sempre que alguem sofrer ou se achar ameaçado de sofrer violência ou coação em sua liberdade de ir e vir..."</p>
+                        </div>
+                    </div>
+
+                    <!-- Questão 8 -->
+                    <div class="questao" id="q8">
+                        <p class="numero-questao">Questão 8</p>
+                        <p class="enunciado">A Lei de Drogas (11.343/06) considera tráfico de drogas quando a quantidade for:</p>
+                        <label><input type="radio" name="q8" value="A"> A) Qualquer quantidade, desde que destinada ao comércio</label>
+                        <label><input type="radio" name="q8" value="B"> B) Acima de 10 gramas</label>
+                        <label><input type="radio" name="q8" value="C"> C) Acima de 50 gramas</label>
+                        <label><input type="radio" name="q8" value="D"> D) Apenas se for droga sintética</label>
+                        <div class="gabarito" id="gab-q8">
+                            <p><strong>Gabarito: A</strong> - O STF entendeu que o tráfico independe de quantidade fixa, desde que haja animus comercial. A quantidade serve para diferenciar tráfico de associação.</p>
+                        </div>
+                    </div>
+
+                    <!-- Questão 9 -->
+                    <div class="questao" id="q9">
+                        <p class="numero-questao">Questão 9</p>
+                        <p class="enunciado">O Sistema Nacional de Trânsito (CTB) é composto por órgãos:</p>
+                        <label><input type="radio" name="q9" value="A"> A) Normativos, consultivos, executivos e de fiscalização</label>
+                        <label><input type="radio" name="q9" value="B"> B) Apenas executivos e fiscalizadores</label>
+                        <label><input type="radio" name="q9" value="C"> C) Normativos e judiciários</label>
+                        <label><input type="radio" name="q9" value="D"> D) Legislativos e administrativos</label>
+                        <div class="gabarito" id="gab-q9">
+                            <p><strong>Gabarito: A</strong> - Art. 14 do CTB: órgãos normativos (CONTRAN), consultivos (CETRAN), executivos (DETRAN) e fiscalizadores (PRF, PM).</p>
+                        </div>
+                    </div>
+
+                    <!-- Questão 10 -->
+                    <div class="questao" id="q10">
+                        <p class="numero-questao">Questão 10</p>
+                        <p class="enunciado">A prescrição da pretensão punitiva do estado, no crime de lesão corporal dolosa (CP), ocorre em:</p>
+                        <label><input type="radio" name="q10" value="A"> A) 2 anos</label>
+                        <label><input type="radio" name="q10" value="B"> B) 4 anos</label>
+                        <label><input type="radio" name="q10" value="C"> C) 8 anos</label>
+                        <label><input type="radio" name="q10" value="D"> D) 12 anos</label>
+                        <div class="gabarito" id="gab-q10">
+                            <p><strong>Gabarito: C</strong> - Art. 109, IV do CP: prescrição em 8 anos para crimes com pena máxima superior a 2 anos (lesão dolosa: 1 a 5 anos).</p>
+                        </div>
+                    </div>
+
+                    <button type="button" class="btn-gabarito" onclick="mostrarGabarito()">📊 Ver Gabarito Completo</button>
+                    <button type="reset" class="btn-limpar" onclick="limparGabarito()">🔄 Refazer Simulado</button>
+                </form>
+
+                <div id="resultado-final" style="display:none; margin-top:20px; padding:15px; background:#e8f5e9; border-left:4px solid #4caf50; border-radius:5px;">
+                    <h3>🎯 Resultado</h3>
+                    <p id="texto-resultado"></p>
+                    <p><small>Estude os erros e revise os conteúdos correspondentes nas videoaulas!</small></p>
+                </div>
+            </section>
+
+            <section class="banco-questoes">
+                <h2>📚 Banco de Questões por Disciplina</h2>
+                <div class="links-questoes">
+                    <a href="https://www.qconcursos.com/questoes-de-concursos/questoes?discipline=legislacao+de+transito&organ=prf" target="_blank" class="link-externo">🛣️ Legislação de Trânsito - QConcursos</a>
+                    <a href="https://www.qconcursos.com/questoes-de-concursos/questoes?discipline=direito+constitucional&organ=prf" target="_blank" class="link-externo">⚖️ Direito Constitucional - QConcursos</a>
+                    <a href="https://www.qconcursos.com/questoes-de-concursos/questoes?discipline=direito+administrativo&organ=prf" target="_blank" class="link-externo">📜 Direito Administrativo - QConcursos</a>
+                    <a href="https://www.qconcursos.com/questoes-de-concursos/questoes?discipline=direito+penal&organ=prf" target="_blank" class="link-externo">🔒 Direito Penal - QConcursos</a>
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>🚔 Cursinho PRF - Preparação gratuita para o concurso da Polícia Rodoviária Federal</p>
+            <p>Feito por e para concurseiros | Bons estudos e boa prova!</p>
+        </div>
+    </footer>
+
+    <script>
+        function mostrarGabarito() {
+            // Mostra todos os gabaritos
+            const gabaritos = document.querySelectorAll('.gabarito');
+            gabaritos.forEach(g => g.style.display = 'block');
+            
+            // Calcula acertos
+            const gabaritoCorreto = { q1: 'B', q2: 'B', q3: 'B', q4: 'B', q5: 'C', q6: 'D', q7: 'A', q8: 'A', q9: 'A', q10: 'C' };
+            let acertos = 0;
+            
+            for (let q in gabaritoCorreto) {
+                const selecionado = document.querySelector(`input[name="${q}"]:checked`);
+                if (selecionado && selecionado.value === gabaritoCorreto[q]) {
+                    acertos++;
+                    document.getElementById(q).style.borderLeft = '4px solid #4caf50';
+                } else {
+                    document.getElementById(q).style.borderLeft = '4px solid #f44336';
+                }
+            }
+            
+            // Mostra resultado
+            const resultado = document.getElementById('resultado-final');
+            const texto = document.getElementById('texto-resultado');
+            resultado.style.display = 'block';
+            texto.innerHTML = `Você acertou <strong>${acertos} de 10</strong> questões!<br>Nota: ${acertos} pontos. ${acertos >= 7 ? '🎉 Excelente!' : acertos >= 5 ? '👍 Na média, mas dá para melhorar!' : '💪 Continue estudando, você vai conseguir!'}`;
+            
+            window.scrollTo(0, document.body.scrollHeight);
+        }
+        
+        function limparGabarito() {
+            const gabaritos = document.querySelectorAll('.gabarito');
+            gabaritos.forEach(g => g.style.display = 'none');
+            document.getElementById('resultado-final').style.display = 'none';
+            const questoes = document.querySelectorAll('.questao');
+            questoes.forEach(q => q.style.borderLeft = '4px solid #ddd');
+        }
+    </script>
+
+</body>
+</html>
